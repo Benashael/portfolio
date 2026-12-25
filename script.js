@@ -24,7 +24,7 @@ const experience = [
     role: 'Data Science Intern',
     company: 'CodSoft',
     period: 'May 2024 – May 2024',
-    location: '',
+    location: 'Remote',
     points: [
       'Architected dynamic web applications using Python and Streamlit, transformed more than 7 complex datasets into actionable insights and boosted prediction accuracy to over 95% for enhanced decision-making.',
       'Utilized Seaborn and Matplotlib to create 5 plus interactive dashboards, enhancing data visualization and insights.'
@@ -44,7 +44,7 @@ const experience = [
     role: 'Digital Content Creator',
     company: 'Kindle Direct Publishing',
     period: 'Feb 2023 – Aug 2023',
-    location: '',
+    location: 'Remote',
     points: [
       'Authored and published engaging eBooks on emerging technologies and trending concepts, captivating a diverse audience of tech enthusiasts and professionals, and sold over 55 copies of eBooks.',
       'Integrated AI-generated insights and data points using NLP techniques to enrich content and provide cutting-edge perspectives, published 4 books, each with over 12 chapters.'
@@ -54,7 +54,7 @@ const experience = [
     role: 'Data Science Intern',
     company: 'IETE',
     period: 'May 2023 – Jun 2023',
-    location: '',
+    location: 'Remote',
     points: [
       'Engineered real-time data science applications with dynamic Power BI dashboards and advanced Scikit-Learn models, crafting over 10 visualizations for 4 different applications.',
       'Formulated and deployed text and image processing techniques using TensorFlow and OpenCV.'
